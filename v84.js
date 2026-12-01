@@ -479,7 +479,7 @@
 
     banner.addEventListener('click', function () {
       window.open(
-        'https://ejs1f.20137290.com/register.html',
+        'https://z6w5q.20137290.com/register.html',
         '_blank',
         'noopener,noreferrer'
       );
